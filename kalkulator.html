@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robotic Calculator</title>
+  <link rel="stylesheet" href="kalkulator.css">
+</head>
+<body>
+
+<div class="calculator">
+
+  <div class="title">ROBOTIC CALCULATOR</div>
+
+  <div class="display">
+    <!-- Soal besar di atas -->
+    <div id="question">0</div>
+
+    <!-- Hasil kecil di bawah -->
+    <div id="result">0</div>
+  </div>
+
+  <div class="buttons">
+
+    <button class="top" onclick="clearDisplay()">AC</button>
+    <button class="top" onclick="deleteLast()">⌫</button>
+    <button class="top" onclick="appendValue('%')">%</button>
+    <button class="operator" onclick="appendValue('/')">÷</button>
+
+    <button onclick="appendValue('7')">7</button>
+    <button onclick="appendValue('8')">8</button>
+    <button onclick="appendValue('9')">9</button>
+    <button class="operator" onclick="appendValue('*')">×</button>
+
+    <button onclick="appendValue('4')">4</button>
+    <button onclick="appendValue('5')">5</button>
+    <button onclick="appendValue('6')">6</button>
+    <button class="operator" onclick="appendValue('-')">−</button>
+
+    <button onclick="appendValue('1')">1</button>
+    <button onclick="appendValue('2')">2</button>
+    <button onclick="appendValue('3')">3</button>
+    <button class="operator" onclick="appendValue('+')">+</button>
+
+    <button class="zero" onclick="appendValue('0')">0</button>
+    <button onclick="appendValue('.')">.</button>
+    <button class="equal" onclick="calculate()">=</button>
+
+    <button class="science" onclick="squareRoot()">√</button>
+    <button class="science" onclick="square()">x²</button>
+    <button class="science" onclick="power()">xʸ</button>
+    <button class="science" onclick="appendValue('(')">(</button>
+
+    <button class="science" onclick="appendValue(')')">)</button>
+    <button class="science" onclick="sin()">sin</button>
+    <button class="science" onclick="cos()">cos</button>
+    <button class="science" onclick="tan()">tan</button>
+
+  </div>
+
+</div>
+
+<script src="kalkulator.js"></script>
+</body>
+</html>
